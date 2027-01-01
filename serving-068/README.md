@@ -28,3 +28,5 @@ Attention projections use FP8 throughout. MLP projections start in NVFP4. The nu
 - These are author measurements. The tables allow arithmetic checks. Prompts, token IDs, model weights and private engine code are excluded. Independent reproduction and long-context performance remain open.
 
 [Single-request experiment and checkpoint details](../)
+
+The [Hugging Face dataset](https://huggingface.co/datasets/liqdmetal/Muse-Glimmer-1.5-30B-TCQ-RTX-5090-Benchmarks/tree/1359b44e3a7147613d31c971b02e544b9b0a21fc) contains 168 timing rows from earlier single-stream experiments (032–034). Use the two CSVs above for round 068. The workloads and concurrency differ, so dividing the headline rates would give a misleading speedup.
