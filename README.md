@@ -1,4 +1,10 @@
-# Muse Glimmer 1.5 30B on one GeForce RTX 5090
+# LiQDMetal inference benchmarks on one GeForce RTX 5090
+
+## NemoChonk
+
+[Single-user speed, GPU energy and long-context retrieval](nemo-472/) · 277.3 completion tokens/s on short prompts. Median time to visible text was 7.23 seconds with 130,534 input tokens.
+
+## Muse Glimmer 1.5 30B
 
 **[512-slot serving experiment](serving-068/)** · 5,142 aggregate output tokens/s, 12.72 median tokens/s per request. Mixed precision changes the answers. See all six runs and their quality measurements.
 
