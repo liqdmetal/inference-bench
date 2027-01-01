@@ -1,5 +1,9 @@
 # Muse Glimmer 1.5 30B on one GeForce RTX 5090
 
+**[512-slot serving experiment](serving-068/)** · 5,142 aggregate output tokens/s, 12.72 median tokens/s per request. Mixed precision changes the answers. See all six runs and their quality measurements.
+
+## Single-stream benchmark
+
 LiQDMetal experimental CUDA engine, round 036. One request at a time.
 The six-prompt repeat delivered **346.96 decode tokens/s** and
 **309.08 output tokens/s including prefill**. The separate three-prompt
@@ -38,5 +42,5 @@ quantized reference. Quality relative to the original weights remains open.
 
 These are author measurements. The public data lets readers recalculate
 the rates. It excludes prompts, token IDs, model weights and private engine
-source. Independent reproduction, concurrent serving, long-context testing
+source. Independent reproduction, long-context testing
 and comparisons under matched power limits remain open.
